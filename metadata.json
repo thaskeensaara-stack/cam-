@@ -1,0 +1,6 @@
+{
+  "name": "MP Photo Guide",
+  "description": "Luxury Photography & Optics Showcase, Official Brand Portfolio & Professional Advisory in Bangalore",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
